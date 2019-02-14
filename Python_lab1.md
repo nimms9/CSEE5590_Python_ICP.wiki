@@ -47,10 +47,10 @@
 
 
 ## *Workflow*
-******QUESTION-1**
+**QUESTION-1**
 * Computing net amount of bank transaction by taking input from the user console.
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1.JPG?raw=true)
-**PROGRAM **                                     
+**PROGRAM**                                     
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1code.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1code.JPG?raw=true)
 **OUTPUT**
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1out.JPG?raw=true)
@@ -96,6 +96,7 @@
 
 **QUESTION-6**
 * Writing the information of US states and their capitals into a file using web scrapping (beautiful soup library)
+
 **PROGRAM**
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/6.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/6.JPG?raw=true)
 **OUTPUT**
