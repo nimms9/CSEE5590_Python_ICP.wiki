@@ -47,60 +47,90 @@
 
 
 ## *Workflow*
+
 **QUESTION-1**
+
 * Computing net amount of bank transaction by taking input from the user console.
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1.JPG?raw=true)
+
 **PROGRAM**                                     
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1code.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1code.JPG?raw=true)
+
 **OUTPUT**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/1out.JPG?raw=true)
 
 
 
 **QUESTION-2**
+
 * Creating the dictionary from list of tuples and displaying them in sorted order.
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2.JPG?raw=true)
+
 **PROGRAM**
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2code.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2code.JPG?raw=true)
+
 **OUTPUT**
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2out.JPG?raw=true)
 
 
 
 **QUESTION-3**
+
 * Finding the list of students who are common/not common in both the classes using set operations and displaying the list of students.
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/3.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/3.JPG?raw=true)
+
 **PROGRAM**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/3code.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/3code.JPG?raw=true)
+
 **OUTPUT**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/3out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/3out.JPG?raw=true)
 
 
 **QUESTION-4**
+
 * Finding the longest sub-string without repeating characters along with the length.
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/4.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/4.JPG?raw=true)
+
 **PROGRAM**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/4code.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/4code.JPG?raw=true)
+
 **OUTPUT**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/4out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/4out.JPG?raw=true)
 
 
 
 **QUESTION-5**
+
 * Airline booking reservation system using oops concepts like multiple inheritance, Abstraction, constructor instantiation and super call
 
 **PROGRAM**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/5.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/5.JPG?raw=true)
+
 **OUTPUT**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/5out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/5out.JPG?raw=true)
 
 
 **QUESTION-6**
+
 * Writing the information of US states and their capitals into a file using web scrapping (beautiful soup library)
 
 **PROGRAM**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/6.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/6.JPG?raw=true)
+
 **OUTPUT**
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/6out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/6out.JPG?raw=true)
 
 
