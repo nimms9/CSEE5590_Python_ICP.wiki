@@ -67,13 +67,13 @@
 
 * Creating the dictionary from list of tuples and displaying them in sorted order.
 
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2.JPG?raw=true)
+![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2.JPG](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2.JPG)
 
 **PROGRAM**
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2code.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2code.JPG?raw=true)
+![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2code.JPG](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2code.JPG)
 
 **OUTPUT**
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2out.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2out.JPG?raw=true)
+![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2out.JPG](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-1/Documentation/2out.JPG)
 
 
 
