@@ -60,4 +60,8 @@
 
 3.[http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names](http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names)
 
+4. [https://archive.ics.uci.edu/ml/machine-learning-databases/00476/](https://archive.ics.uci.edu/ml/machine-learning-databases/00476/)
+
+5. [http://archive.ics.uci.edu/ml/datasets/Servo](http://archive.ics.uci.edu/ml/datasets/Servo)
+
                                                          THE END
