@@ -16,6 +16,18 @@
 
 *ID: 15*
 
+## Introduction
+
+* This lab assignment is about using classification, clustering, regression and nlp(nltk) on different datasets.
+* we observe accuracy for classification, clustering, and regression methods.
+
+## Objective
+
+* Our main objective in this assignment is to use a dataset and split it into train and test apart. And use specific classification/clustering/regression method to train the dataset to fit it to the particular corresponding model.
+* Finally we measure the accuracy for each of the method.
+
+## Approaches
+
 
 
 **QUESTION-1**
