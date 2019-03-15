@@ -67,6 +67,8 @@
 
 **QUESTION-3**
 
+* Initially we read data from file and tokenized the text into words and applied lemmatization on each word.
+* we also extracted top 10 trigrams based on their count and displayed the sentences with the most repeated trigrams.
 
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true)
 
@@ -81,6 +83,8 @@
 
 
 **QUESTION-4**
+
+* we used multiple regression model and used one hot encoding on the chosen dataset and reported the RMSE and R2
 
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/4.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/4.JPG?raw=true)
 
