@@ -28,23 +28,46 @@
 
 ## Approaches
 
+* Given in the lab assignment for classification we have used algorithms like Naive Baye's, SVM, KNN on a chosen dataset and reported the accuracy.
+* For clustering we used KMeans on a chosen dataset and visualized the clusters.
+* For the nlp question we used nltk and performed different operations like Tokenization, Lemmatization, Trigrams on the given input file.
+* For regression we performed multiple linear regression on a chosen dataset and reported RMSE, R^2.
 
+## Workflow
+
+* Team member-1: completed question 1, half part in 3rd question and video.
+* Team member-2: completed question 2 and other half part in 3rd question.
+* Team member-3: completed question 4 and documentation.
+
+# Datasets
+
+* [http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names](http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names)
+
+* [https://archive.ics.uci.edu/ml/machine-learning-databases/00476/](https://archive.ics.uci.edu/ml/machine-learning-databases/00476/)
+
+* [http://archive.ics.uci.edu/ml/datasets/Servo](http://archive.ics.uci.edu/ml/datasets/Servo)
+
+## Evaluation and Discussion 
 
 **QUESTION-1**
 
+* We used one hot encoding for categorical features and mean technique for handling null Values.
+* SVM classifier got more accuracy than other two classifiers for post operative patient data.
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/1.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/1.JPG?raw=true)
 
-
-
-
-
 **QUESTION-2**
+
+* We used elbow method to find optimal number of clusters and evaluated the silhouette score.
+* we visualized the clusters using matplot lib
 
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2.JPG?raw=true)
 
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2a.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2a.JPG?raw=true)
 
 **QUESTION-3**
+
+
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true)
 
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3c.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3c.JPG?raw=true)
@@ -70,10 +93,5 @@
 
 2.[https://docs.python.org/3/](https://docs.python.org/3/)
 
-3.[http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names](http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names)
-
-4. [https://archive.ics.uci.edu/ml/machine-learning-databases/00476/](https://archive.ics.uci.edu/ml/machine-learning-databases/00476/)
-
-5. [http://archive.ics.uci.edu/ml/datasets/Servo](http://archive.ics.uci.edu/ml/datasets/Servo)
 
                                                          THE END
